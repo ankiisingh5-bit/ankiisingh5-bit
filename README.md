@@ -5,7 +5,7 @@ B.Tech Civil Engineering | Site Engineer
 - Rath, Uttar Pradesh, India
 - Hindi native speaker, working English
 - Kaam: Hindi transcription, data annotation, MS Excel / MS Word
-- Roz 2 ghante work-from-home kaam ke liye uplabdh, padhai ke saath
+- Roz 2 ghante work-from-home kaam ke liye uplabdh
 
 ## Yahan kya hai
 - Study skills: exam PDF, mock test aur study video banane ke apne tareeke
