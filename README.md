@@ -9,4 +9,7 @@ B.Tech Civil Engineering | Site Engineer
 
 ## Yahan kya hai
 - Study skills: exam PDF, mock test aur study video banane ke apne tareeke
+- Freelancing: Hindi transcription, data annotation, Excel data work
+- YouTube / Instagram: content banana, video editing, page chalane ke tareeke
+- Intraday: Nifty / BankNifty paper trading, chart padhna, risk sambhalna
 - Portfolio page: https://ankiisingh5-bit.github.io
