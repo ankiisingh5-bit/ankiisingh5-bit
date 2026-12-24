@@ -1,6 +1,6 @@
 # Ankit Singh
 
-B.Tech Civil Engineering | Site Engineer | Banking exam aspirant
+B.Tech Civil Engineering | Site Engineer
 
 - Rath, Uttar Pradesh, India
 - Hindi native speaker, English seekh raha hun
